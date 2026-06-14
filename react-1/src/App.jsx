@@ -27,7 +27,7 @@ function App() {
           btn="Wanna start?"
         />
         <Card
-          title="My Name is Saraa"
+          title="My Name is Saraa! how are you?"
           desc="tetur adipisicing elit. Enim, ipsam quia! Ad odit neque natus, fugiat veniam rerum voluptatum voluptatem commodi reprehenderit itaque libero laborum deleniti, sed inventore nihil maxime necessitatibus ullam ipsa accusantium optio vero earum aliquam laudantium hic." btn="Get started now!"
         />
         <Card  title="code with sara" desc="You wanna be a pro web developer? dont wait for right time,this is your right time" btn="Dont think twice!"/>
